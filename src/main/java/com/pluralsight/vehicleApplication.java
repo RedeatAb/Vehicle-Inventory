@@ -42,7 +42,7 @@ public class vehicleApplication {
                     findVehiclesByMakeModel();
                     break;
                 case 3:
-                     findVehiclesByPrice();
+                    findVehiclesByPrice();
                     break;
                 case 4:
                     findVehiclesByColor();
@@ -124,6 +124,7 @@ public class vehicleApplication {
 
         }
     }
+
     static void addAVehicle() {
         // Stop if the lot is full, so we don't go past spot 19 and crash.
         if (count == vehicles.length) {
@@ -157,6 +158,7 @@ public class vehicleApplication {
         count++;
 
 
-
-
     }
+
+
+}
