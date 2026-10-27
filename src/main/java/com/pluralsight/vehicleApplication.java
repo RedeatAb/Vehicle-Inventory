@@ -33,9 +33,27 @@ public class vehicleApplication {
             System.out.println("Enter your command: ");
 
             int command = scanner.nextInt();   // read the number the user typed
-            scanner.nextLine();                // throw away the leftover Enter key
+            scanner.nextLine();// throw away the leftover Enter key
+            switch (command) {
+                case 1:
+                    listAllVehicles();
+                    break;
+            }
 
 
+        }
+    }
+    //print cars
+    static void printVehicle(Vehicle v) {
+        System.out.println(v.getVehicleId() + " | " + v.getMakeModel() + " | " + v.getColor()
+                + " | " + v.getOdometerReading() + " miles | $" + v.getPrice());
+    }
+
+    static void listAllVehicles() {
+        // Go through each filled spot. We stop at "count", not 20,
+        // so we never touch the empty spots (which would crash the program).
+        for (int i = 0; i < count; i++) {
+            printVehicle(vehicles[i]);
         }
     }
 }
