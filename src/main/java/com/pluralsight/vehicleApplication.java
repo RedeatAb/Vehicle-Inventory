@@ -34,6 +34,7 @@ public class vehicleApplication {
 
             int command = scanner.nextInt();   // read the number the user typed
             scanner.nextLine();// throw away the leftover Enter key
+            // adding switch cases
             switch (command) {
                 case 1:
                     listAllVehicles();
